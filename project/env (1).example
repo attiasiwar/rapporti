@@ -1,0 +1,5 @@
+DATABASE_URL=postgresql+psycopg://rapporti:rapporti@localhost:5432/rapporti
+SECRET_KEY=12345678901234567890123456789012
+GEMINI_API_KEY=AQ.Ab8RN6KQkxw9FoH9vJILbo0HpKUkbhm0uu_eNBVySJHSZht2DQ
+AI_MODEL=gemini-3.8-flash
+CORS_ORIGINS=http://localhost:3000

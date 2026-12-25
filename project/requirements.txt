@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]>=3.2,<4
+pydantic[email]
+bcrypt
+pyjwt
+python-dotenv
+python-multipart
+google-genai
+python-docx
+pypdf
+reportlab
+Markdown>=3.8,<4
+fastembed
